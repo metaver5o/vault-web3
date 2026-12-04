@@ -17,7 +17,7 @@
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-router-dom": "^6.30.0",
+    "react-router-dom": "^7.18.7",
     "vite-plugin-node-polyfills": "^0.25.0"
   },
   "devDependencies": {
